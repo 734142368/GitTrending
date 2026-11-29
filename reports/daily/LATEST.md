@@ -1,4 +1,4 @@
-# 📅 OpenGithubs 日榜中文深度汇总（2026-11-27）
+# 📅 OpenGithubs 日榜中文深度汇总（2026-11-28）
 
 > 数据来源：[OpenGithubs/github-daily-rank](https://github.com/OpenGithubs/github-daily-rank) ｜ 共收录 **10** 个热门项目
 
