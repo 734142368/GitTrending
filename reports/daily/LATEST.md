@@ -1,4 +1,4 @@
-# 📅 OpenGithubs 日榜中文深度汇总（2026-11-28）
+# 📅 OpenGithubs 日榜中文深度汇总（2026-11-29）
 
 > 数据来源：[OpenGithubs/github-daily-rank](https://github.com/OpenGithubs/github-daily-rank) ｜ 共收录 **10** 个热门项目
 
@@ -13,7 +13,7 @@
 | 5 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) 🔁 | Rust | 10.1k | 🔺567 | 一个Rust重写工具，支持将现有应用（如TypeScript、Python、Java等）逐步迁移到Rust，通过行为录制与验证确保重写后的功能与原版一致，提升性能和安全性。 |
 | 6 | [superdesigndev/treg](https://github.com/superdesigndev/treg) 🔁 | Python | 9.5k | 🔺557 | （AI 总结失败，原文：OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn） |
 | 7 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) 🔁 | Rust | 8.9k | 🔺463 | 一个开源推理引擎，通过将AI模型分散到GPU、内存和SSD，让日常电脑也能运行大型模型。 |
-| 8 | [intel/intel-one-mono](https://github.com/intel/intel-one-mono) 🔁 | 未知 | 10.7k | 🔺427 | Intel One Mono 是一款专为开发者设计的开源等宽字体，旨在通过高清晰度和易读性，减轻长时间编码带来的视觉疲劳，减少错误。 |
+| 8 | [intel/intel-one-mono](https://github.com/intel/intel-one-mono) 🔁 | 未知 | 11.1k | 🔺365 | Intel One Mono 是一款专为开发者设计的开源等宽字体，旨在通过高清晰度和易读性，减轻长时间编码带来的视觉疲劳，减少错误。 |
 | 9 | [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) 🔁 | C | 4.2k | 🔺342 | 在arm64 Linux上将macOS的XNU内核作为可加载模块运行，实现macOS用户空间应用与Linux应用并存的原生体验。 |
 | 10 | [xcl-dev/xcl](https://github.com/xcl-dev/xcl) 🔁 | Rust | 8.6k | 🔺312 | XCL是一个Xbox Series X\|S游戏兼容层，让主机游戏在Windows PC上原生运行，无需CPU模拟，重编译RDNA2着色器。 |
 
@@ -110,7 +110,7 @@
 
 ### 8. [intel/intel-one-mono](https://github.com/intel/intel-one-mono)
 
-- **热度**：⭐ 10.7k（本期新增 🔺427）｜ **语言**：`未知` · 🔁 连续/近期上榜
+- **热度**：⭐ 11.1k（本期新增 🔺365）｜ **语言**：`未知` · 🔁 连续/近期上榜
 - **标签**：`字体` `等宽字体` `开发者工具` `可访问性`
 - **一句话定位**：Intel One Mono 是一款专为开发者设计的开源等宽字体，旨在通过高清晰度和易读性，减轻长时间编码带来的视觉疲劳，减少错误。
 - **核心功能**：
