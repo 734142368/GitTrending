@@ -688,5 +688,114 @@
       ]
     },
     "updated_at": "2026-11-27"
+  },
+  "vorssaint/vorssaint-utils": {
+    "language": "Swift",
+    "license": "GPL-3.0",
+    "homepage": "https://vorssaint.com",
+    "description": "Free and open-source macOS menu bar toolkit.",
+    "summary": {
+      "one_liner": "免费开源的macOS菜单栏工具集，集系统监控、音量控制、窗口管理等十余种付费Mac应用功能于一体，提升效率。",
+      "features": [
+        "多功能集成与模块化：将十余种付费Mac应用功能整合于一个菜单栏图标，支持按需安装，且完全免费、开源、无追踪。",
+        "高级音量与系统监控：提供应用级音量混音、输出切换、麦克风静音，以及CPU、内存、网络、温度等实时系统监控与警报。",
+        "高效窗口与应用管理：增强型应用切换、窗口布局吸附、Dock预览、文本片段、鼠标行为优化等。"
+      ],
+      "use_cases": "适用于追求效率和个性化定制的macOS用户，通过一个免费开源工具，替代多个付费应用，集中管理系统、音频、窗口和日常操作，提升使用体验。",
+      "tags": [
+        "macOS",
+        "系统工具",
+        "效率工具",
+        "开源软件"
+      ]
+    },
+    "updated_at": "2026-11-30"
+  },
+  "EL4CTEO/fast-anything": {
+    "language": "Rust",
+    "license": "MIT",
+    "homepage": "https://www.npmjs.com/package/@el4cteo/fast-anything",
+    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+    "summary": {
+      "one_liner": "fast-anything 是一款性能优化工具，它能识别应用中的慢函数，利用AI代理将其精准重写为Rust代码，并验证效果，实现跨语言的局部性能飞跃。",
+      "features": [
+        "精准识别应用中耗时函数，定位性能瓶颈。",
+        "AI代理（如Claude, Codex）自动将慢函数重写为高性能Rust代码。",
+        "严格验证移植代码与原代码行为一致性及性能提升。",
+        "支持Python、JS/TS、Java、Go等多种主流语言的局部优化。",
+        "提供可切换、可回滚的Rust代码集成方案，并生成详细性能报告。"
+      ],
+      "use_cases": "适用于希望提升现有应用性能的开发者、团队和架构师。当现有应用（如Python、Node.js等）遇到性能瓶颈，但又不想或不能完全重写时，可使用fast-anything快速定位并优化关键慢函数，实现显著加速。",
+      "tags": [
+        "性能优化",
+        "AI编程助手",
+        "多语言互操作",
+        "Rust"
+      ]
+    },
+    "updated_at": "2026-11-30"
+  },
+  "Anil-matcha/Open-Generative-AI": {
+    "language": "JavaScript",
+    "license": "MIT",
+    "homepage": "https://muapi.ai/open-generative-ai?utm_source=github&utm_medium=about&utm_campaign=open-generative-ai",
+    "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+    "summary": {
+      "one_liner": "一个免费、开源、无审查的AI图像与视频生成平台，整合800+模型，支持自托管。",
+      "features": [
+        "无审查的AI图像与视频生成，无内容过滤",
+        "免费开源，支持自托管部署，MIT许可",
+        "集成800+前沿AI模型（如Midjourney, Kling, Sora, Veo）",
+        "提供白标（White Label）服务，可打造自有品牌AI工作室"
+      ],
+      "use_cases": "适用于追求无审查、高自由度AI创作的个人开发者和内容创作者。企业或创业者也可利用其白标服务快速搭建自有品牌的AI图像视频生成平台。",
+      "tags": [
+        "生成式AI",
+        "AI图像视频",
+        "开源工具",
+        "无审查"
+      ]
+    },
+    "updated_at": "2026-11-30"
+  },
+  "guillaumemeyer/watermarks-remover": {
+    "language": "Python",
+    "license": "MIT",
+    "homepage": "https://github.com/guillaumemeyer/watermarks-remover",
+    "description": "A privacy-first app that strips AI watermarks from content you own.",
+    "summary": {
+      "one_liner": "一个注重隐私的Python应用，用于从您拥有的文本和文件中移除多厂商AI生成内容的水印和溯源标记。",
+      "features": [
+        "支持移除Claude、Gemini、OpenAI等主流AI厂商在文本和文件中的水印。",
+        "可清除图片、文档、音视频等多种文件类型中的C2PA、EXIF、XMP等元数据水印。",
+        "能够处理文本中不可见的Unicode字符、统计学文本水印等多种隐形标记。",
+        "作为AI代理技能（Agent Skill）运行，通过HTTP调用后端Python服务，易于集成和部署。"
+      ],
+      "use_cases": "适用于希望保护内容隐私、确保数据纯净度的个人用户和开发者，可用于清除AI生成内容中的潜在追踪信息。",
+      "tags": [
+        "AI",
+        "水印移除",
+        "隐私保护",
+        "内容净化"
+      ]
+    },
+    "updated_at": "2026-11-30"
+  },
+  "baidu/Unlimited-OCR": {
+    "language": "Python",
+    "license": "MIT",
+    "homepage": "",
+    "description": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
+    "summary": {
+      "one_liner": "（AI 总结失败，原文：Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.）",
+      "features": [
+        "错误信息: The read operation timed out"
+      ],
+      "use_cases": "待重试",
+      "tags": [
+        "Python"
+      ]
+    },
+    "updated_at": "2026-11-30"
   }
 }
