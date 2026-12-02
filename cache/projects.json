@@ -1299,5 +1299,112 @@
       ]
     },
     "updated_at": "2026-12-01"
+  },
+  "alesha-pro/llm.asm": {
+    "language": "Assembly",
+    "license": "MIT",
+    "homepage": "",
+    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+    "summary": {
+      "one_liner": "一个完全由纯 x86-64 汇编编写的大模型推理、训练与裸机操作系统项目，实现了零 C 语言、零标准库和零依赖。",
+      "features": [
+        "完全使用 NASM 汇编实现，无 C 语言运行时及第三方依赖，体积仅几十KB",
+        "包含 Qwen3-0.6B 推理、裸机引导系统、Mini-GPT 训练器及终端盲文 TUI 界面",
+        "针对 CPU 进行了极致的 AVX2/FMA 汇编指令优化，推理性能超越部分主流 C++ 实现"
+      ],
+      "use_cases": "适合底层系统开发者、汇编语言爱好者以及探索 AI 模型极致极限性能的研究人员。",
+      "tags": [
+        "Assembly",
+        "Machine Learning",
+        "OS Development"
+      ]
+    },
+    "updated_at": "2026-12-02"
+  },
+  "nexu-io/opengame": {
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "homepage": "",
+    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "summary": {
+      "one_liner": "开源的超级游戏智能体，赋能 Claude Code、DeepSeek 等 AI 智能体一键开发、测试并发布 3D 与小游戏。",
+      "features": [
+        "支持 22+ 本地主流编码智能体（Claude Code、DeepSeek、Codex 等），通过单一提示词驱动全栈游戏开发",
+        "内置 25 款可直接运行和一键重构的 3D、Voxel 及 H5 游戏模板，开箱即用",
+        "打通从游戏创作、逻辑校验、自动化测试到多平台（TapTap、微信小游戏、Telegram、各大广告网络）的一站式发布与变现流水线"
+      ],
+      "use_cases": "适合独立游戏开发者、AI 编程爱好者以及希望快速构建、重构并发布跨平台游戏与可玩广告的创作者。",
+      "tags": [
+        "AI 游戏生成器",
+        "AI 智能体",
+        "游戏开发",
+        "TypeScript"
+      ]
+    },
+    "updated_at": "2026-12-02"
+  },
+  "Reukix/Reloc": {
+    "language": "Swift",
+    "license": "AGPL-3.0",
+    "homepage": "",
+    "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+    "summary": {
+      "one_liner": "一款面向 iOS 设备的本机虚拟外设定位模拟工具，无需电脑或 VPN，通过系统底层外设通道实现高精度的外设级定位注入。",
+      "features": [
+        "外设级定位注入：通过 CoreAccessories 与 iAP2 创建虚拟外设，无需越狱、配对文件或网络代理。",
+        "全功能轨迹与摇杆：支持贴路规划、手绘轨迹、GPX 导入、4档变速以及 360° 悬浮虚拟摇杆自由漫游。",
+        "双向纠偏与自动化：内置 GCJ-02 与 WGS-84 双向纠偏及多源地图，并提供 Apple 快捷指令与 URL Scheme 支持。"
+      ],
+      "use_cases": "适用于需要在 iOS 设备上进行软件开发、测试或定位调试的开发者与极客用户。",
+      "tags": [
+        "iOS",
+        "Swift",
+        "Location Simulator",
+        "Development Tool"
+      ]
+    },
+    "updated_at": "2026-12-02"
+  },
+  "ubiquitarianism/leonida": {
+    "language": "Python",
+    "license": "GPL-3.0",
+    "homepage": "https://leonida.now",
+    "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+    "summary": {
+      "one_liner": "这是一个将 Xbox Series 版《GTA 6》移植到 Windows PC 上运行的开源兼容层项目，通过重新实现主机系统软件和转换图形程序来实现在电脑上游玩。",
+      "features": [
+        "原生加载并运行 Xbox Series 版游戏代码，无需任何游戏本体、密钥或可执行文件注入",
+        "重写主机系统软件并将图形程序及着色器实时转译为 PC 端的 Direct3D 12 运行时",
+        "支持手柄、键鼠操作及动态分辨率调整，并对 RTX 显卡提供帧生成技术支持"
+      ],
+      "use_cases": "适合拥有正版 Xbox Series 版《GTA 6》游戏文件、希望在 Windows 10/11 电脑上进行技术研究或游玩的硬核 PC 玩家。",
+      "tags": [
+        "Python",
+        "模拟器",
+        "游戏移植",
+        "GTA6"
+      ]
+    },
+    "updated_at": "2026-12-02"
+  },
+  "tailscale/tailcat": {
+    "language": "Go",
+    "license": "BSD-3-Clause",
+    "homepage": "https://tailscale.com/tailcat",
+    "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+    "summary": {
+      "one_liner": "基于 Tailscale 数据平面实现的现代化 netcat，无需控制平面与账号即可建立端到端加密通道。",
+      "features": [
+        "基于 Tailscale 底层（magicsock 与 WireGuard）提供点对点端到端加密",
+        "无需 Tailscale 账号、无需管理员权限及修改路由表，即开即用",
+        "支持标准输入输出流传输、TCP 端口转发及 WebAssembly 浏览器端互通"
+      ],
+      "use_cases": "适用于开发者在不同机器之间快速安全地传输文件、管道流交互或临时暴露本地网络端口。",
+      "tags": [
+        "网络工具",
+        "Go"
+      ]
+    },
+    "updated_at": "2026-12-02"
   }
 }
