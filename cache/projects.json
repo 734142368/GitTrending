@@ -1406,5 +1406,47 @@
       ]
     },
     "updated_at": "2026-12-02"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "language": "Python",
+    "license": "MIT",
+    "homepage": "https://agent.garrettstimpson.ca/remove",
+    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "summary": {
+      "one_liner": "一个开源的 Python 脚本工具，自动向各大个人数据经纪商发送合法的拒绝授权与数据删除请求。",
+      "features": [
+        "自动生成符合当地法律法规（如 CCPA、GDPR 等）的正式删除与退订信件",
+        "支持通过个人免费邮箱直接向数百家数据经纪商批量发送请求",
+        "能够解析并追踪经纪商的回复邮件，提供后续跟进与投诉建议"
+      ],
+      "use_cases": "适用于关注个人隐私保护、希望清理互联网上公开个人信息及数字足迹的普通网民。",
+      "tags": [
+        "数据隐私",
+        "Python脚本"
+      ]
+    },
+    "updated_at": "2026-12-04"
+  },
+  "QuixiAI/nvdriver": {
+    "language": "Rust",
+    "license": "MIT",
+    "homepage": "",
+    "description": "",
+    "summary": {
+      "one_liner": "一个用 Rust 编写的开源无标准库 NVIDIA Linux 内核驱动，旨在完全替代官方闭源驱动，并解锁性能限制。",
+      "features": [
+        "完全兼容官方未修改的用户态组件（如 CUDA、PyTorch、Vulkan、OpenGL 及 nvidia-smi）",
+        "移除官方软件限制，支持无限制的 NVENC 会话、矿卡满血算力、免重启 ECC 开关以及无许可 vGPU",
+        "支持 V100 等显卡的 HBM2 内存超频与动态 P0 性能提升，并提供原生的 hwmon 传感器硬件遥测"
+      ],
+      "use_cases": "适用于追求极致性能、开源自由度以及深度学习优化的 Linux 运维人员、AI 开发者及高级硬件玩家。",
+      "tags": [
+        "Rust",
+        "Linux Kernel Driver",
+        "NVIDIA",
+        "CUDA"
+      ]
+    },
+    "updated_at": "2026-12-04"
   }
 }
