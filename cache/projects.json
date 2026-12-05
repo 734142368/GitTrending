@@ -1448,5 +1448,72 @@
       ]
     },
     "updated_at": "2026-12-04"
+  },
+  "mxhm11cr/WSM": {
+    "language": "C++",
+    "license": "",
+    "homepage": "",
+    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "summary": {
+      "one_liner": "WSM 是一个类似于 WSL 的 Windows 子系统，旨在让用户直接在 Windows 桌面上原生运行 macOS 应用程序。",
+      "features": [
+        "独立的 macOS 应用窗口，完美集成 Windows 任务栏与快捷方式",
+        "支持 GPU 硬件加速与 Metal 图形渲染",
+        "提供剪贴板共享、文件访问及后台运行时自动休眠与唤醒"
+      ],
+      "use_cases": "适合希望在 Windows 电脑上直接运行 macOS 专属软件、进行跨平台开发或体验 Mac 应用的 Windows 用户。",
+      "tags": [
+        "macOS",
+        "Windows",
+        "虚拟化",
+        "系统工具"
+      ]
+    },
+    "updated_at": "2026-12-05"
+  },
+  "wrong-nebula/forma": {
+    "language": "Rust",
+    "license": "GPL-3.0",
+    "homepage": "",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "summary": {
+      "one_liner": "专为 AI  агенты 设计的纯 Rust 无头 3D 建模引擎，可替代笨重的 Blender，提供极速、轻量的 3D 模型生成、布尔运算与 MCP 服务。",
+      "features": [
+        "声明式 Forma-Pipe 管道语言，支持语义化选择器和链式操作，告别脆弱的顶点索引。",
+        "高性能纯 Rust 内核，支持水密多面体网格、严格的流形 CSG 布尔运算、抽壳与细分曲面。",
+        "内置无 GPU 依赖的工作室级 PNG 渲染器与矢量 SVG 技术蓝图生成，极速且省内存。",
+        "提供 MCP 服务端、CLI 以及 AI 智能体友好的技能包与约束解码支持，大幅提升 AI 3D 建模成功率。"
+      ],
+      "use_cases": "适用于需要通过 AI 智能体（如 Claude Code、Cursor）自动生成 3D 模型、CAD 设计和进行程序化 3D 建模的开发者与场景。",
+      "tags": [
+        "rust",
+        "3d-modeling",
+        "ai-agents",
+        "mcp"
+      ]
+    },
+    "updated_at": "2026-12-05"
+  },
+  "Nwflower/Reims-Go": {
+    "language": "Go",
+    "license": "Apache-2.0",
+    "homepage": "reims.dev",
+    "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "summary": {
+      "one_liner": "一款专为 Windows 平台打造的便携式 macOS 虚拟机启动器，支持通过 Vulkan 实现独显 GPU 加速。",
+      "features": [
+        "基于 Vulkan 的 GPU 图形加速，让 macOS 虚拟机获得流畅的 Metal 性能体验",
+        "开箱即用的图形化管理界面，支持一键安装、备份还原、虚拟机克隆及命令行操作",
+        "完善的 Windows 互通功能，支持剪贴板共享、拖拽传文件、文件夹共享及 VS Code 远程开发"
+      ],
+      "use_cases": "适合希望在 Windows PC 上进行 macOS 应用开发、跨平台测试或日常学习研究的技术人员。",
+      "tags": [
+        "虚拟机",
+        "GPU加速",
+        "macOS",
+        "Go"
+      ]
+    },
+    "updated_at": "2026-12-05"
   }
 }
