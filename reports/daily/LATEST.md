@@ -1,4 +1,4 @@
-# 📅 OpenGithubs 日榜中文深度汇总（2026-12-04）
+# 📅 OpenGithubs 日榜中文深度汇总（2026-12-05）
 
 > 数据来源：[OpenGithubs/github-daily-rank](https://github.com/OpenGithubs/github-daily-rank) ｜ 共收录 **10** 个热门项目
 
@@ -6,16 +6,16 @@
 
 | 排名 | 项目 | 语言 | 总 Star | 增长 | 一句话定位 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Rust | 7.4k | 🔺2532 | 专为 AI  агенты 设计的纯 Rust 无头 3D 建模引擎，可替代笨重的 Blender，提供极速、轻量的 3D 模型生成、布尔运算与 MCP 服务。 |
-| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | 3.1k | 🔺926 | WSM 是一个类似于 WSL 的 Windows 子系统，旨在让用户直接在 Windows 桌面上原生运行 macOS 应用程序。 |
-| 3 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) 🔁 | Rust | 13.9k | 🔺474 | 一个Rust重写工具，支持将现有应用（如TypeScript、Python、Java等）逐步迁移到Rust，通过行为录制与验证确保重写后的功能与原版一致，提升性能和安全性。 |
-| 4 | [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) 🔁 | Rust | 6.6k | 🔺393 | 一个用 Rust 编写的开源无标准库 NVIDIA Linux 内核驱动，旨在完全替代官方闭源驱动，并解锁性能限制。 |
-| 5 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) 🔁 | TypeScript | 16.4k | 🔺372 | 这是一个Google Stitch的代理技能库，遵循开放标准，为AI编码代理提供设计、构建和实用工具能力。 |
-| 6 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) 🔁 | Assembly | 5.8k | 🔺294 | 一个完全由纯 x86-64 汇编编写的大模型推理、训练与裸机操作系统项目，实现了零 C 语言、零标准库和零依赖。 |
-| 7 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) 🔁 | C++ | 11.6k | 🔺266 | CrossDesk是一款轻量级、跨平台的远程桌面软件，支持桌面、浏览器、移动端和终端访问，并能集中管理和控制多台设备。 |
-| 8 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | Go | 2.3k | 🔺263 | 一款专为 Windows 平台打造的便携式 macOS 虚拟机启动器，支持通过 Vulkan 实现独显 GPU 加速。 |
-| 9 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) 🔁 | JavaScript | 11.1k | 🔺251 | 提供244种像素艺术特效代码库，涵盖多种游戏元素，并支持导出为精灵图或用于浏览器游戏，还附带AI生成工具。 |
-| 10 | [nexu-io/opengame](https://github.com/nexu-io/opengame) 🔁 | TypeScript | 5.4k | 🔺242 | 开源的超级游戏智能体，赋能 Claude Code、DeepSeek 等 AI 智能体一键开发、测试并发布 3D 与小游戏。 |
+| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) 🔁 | Rust | 9.4k | 🔺2020 | 专为 AI  агенты 设计的纯 Rust 无头 3D 建模引擎，可替代笨重的 Blender，提供极速、轻量的 3D 模型生成、布尔运算与 MCP 服务。 |
+| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) 🔁 | C++ | 3.6k | 🔺587 | WSM 是一个类似于 WSL 的 Windows 子系统，旨在让用户直接在 Windows 桌面上原生运行 macOS 应用程序。 |
+| 3 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) 🔁 | Rust | 14.3k | 🔺448 | 一个Rust重写工具，支持将现有应用（如TypeScript、Python、Java等）逐步迁移到Rust，通过行为录制与验证确保重写后的功能与原版一致，提升性能和安全性。 |
+| 4 | [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) 🔁 | Rust | 6.9k | 🔺336 | 一个用 Rust 编写的开源无标准库 NVIDIA Linux 内核驱动，旨在完全替代官方闭源驱动，并解锁性能限制。 |
+| 5 | [Minireel/HGhub](https://github.com/Minireel/HGhub) 🔁 | Rust | 13.3k | 🔺285 | HGhub是一个通用的插件式视频播放器，通过JS插件聚合多来源内容，提供统一的浏览、播放与管理体验。 |
+| 6 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) 🔁 | TypeScript | 16.7k | 🔺257 | 这是一个Google Stitch的代理技能库，遵循开放标准，为AI编码代理提供设计、构建和实用工具能力。 |
+| 7 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) 🔁 | Go | 2.5k | 🔺247 | 一款专为 Windows 平台打造的便携式 macOS 虚拟机启动器，支持通过 Vulkan 实现独显 GPU 加速。 |
+| 8 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) 🔁 | Assembly | 6k | 🔺235 | 一个完全由纯 x86-64 汇编编写的大模型推理、训练与裸机操作系统项目，实现了零 C 语言、零标准库和零依赖。 |
+| 9 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) 🔁 | JavaScript | 11.3k | 🔺200 | 提供244种像素艺术特效代码库，涵盖多种游戏元素，并支持导出为精灵图或用于浏览器游戏，还附带AI生成工具。 |
+| 10 | [nexu-io/opengame](https://github.com/nexu-io/opengame) 🔁 | TypeScript | 5.6k | 🔺190 | 开源的超级游戏智能体，赋能 Claude Code、DeepSeek 等 AI 智能体一键开发、测试并发布 3D 与小游戏。 |
 
 ---
 
@@ -23,7 +23,7 @@
 
 ### 1. [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
 
-- **热度**：⭐ 7.4k（本期新增 🔺2532）｜ **语言**：`Rust`
+- **热度**：⭐ 9.4k（本期新增 🔺2020）｜ **语言**：`Rust` · 🔁 连续/近期上榜
 - **标签**：`rust` `3d-modeling` `ai-agents` `mcp`
 - **一句话定位**：专为 AI  агенты 设计的纯 Rust 无头 3D 建模引擎，可替代笨重的 Blender，提供极速、轻量的 3D 模型生成、布尔运算与 MCP 服务。
 - **核心功能**：
@@ -35,7 +35,7 @@
 
 ### 2. [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
 
-- **热度**：⭐ 3.1k（本期新增 🔺926）｜ **语言**：`C++`
+- **热度**：⭐ 3.6k（本期新增 🔺587）｜ **语言**：`C++` · 🔁 连续/近期上榜
 - **标签**：`macOS` `Windows` `虚拟化` `系统工具`
 - **一句话定位**：WSM 是一个类似于 WSL 的 Windows 子系统，旨在让用户直接在 Windows 桌面上原生运行 macOS 应用程序。
 - **核心功能**：
@@ -46,7 +46,7 @@
 
 ### 3. [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)
 
-- **热度**：⭐ 13.9k（本期新增 🔺474）｜ **语言**：`Rust` · 🔁 连续/近期上榜
+- **热度**：⭐ 14.3k（本期新增 🔺448）｜ **语言**：`Rust` · 🔁 连续/近期上榜
 - **标签**：`Rust` `代码迁移` `性能优化` `AI辅助开发`
 - **主页**：rust-anything.com
 - **一句话定位**：一个Rust重写工具，支持将现有应用（如TypeScript、Python、Java等）逐步迁移到Rust，通过行为录制与验证确保重写后的功能与原版一致，提升性能和安全性。
@@ -59,7 +59,7 @@
 
 ### 4. [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver)
 
-- **热度**：⭐ 6.6k（本期新增 🔺393）｜ **语言**：`Rust` · 🔁 连续/近期上榜
+- **热度**：⭐ 6.9k（本期新增 🔺336）｜ **语言**：`Rust` · 🔁 连续/近期上榜
 - **标签**：`Rust` `Linux Kernel Driver` `NVIDIA` `CUDA`
 - **一句话定位**：一个用 Rust 编写的开源无标准库 NVIDIA Linux 内核驱动，旨在完全替代官方闭源驱动，并解锁性能限制。
 - **核心功能**：
@@ -68,9 +68,21 @@
   - 支持 V100 等显卡的 HBM2 内存超频与动态 P0 性能提升，并提供原生的 hwmon 传感器硬件遥测
 - **适用场景**：适用于追求极致性能、开源自由度以及深度学习优化的 Linux 运维人员、AI 开发者及高级硬件玩家。
 
-### 5. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+### 5. [Minireel/HGhub](https://github.com/Minireel/HGhub)
 
-- **热度**：⭐ 16.4k（本期新增 🔺372）｜ **语言**：`TypeScript` · 🔁 连续/近期上榜
+- **热度**：⭐ 13.3k（本期新增 🔺285）｜ **语言**：`Rust` · 🔁 连续/近期上榜
+- **标签**：`视频播放器` `插件化`
+- **主页**：https://minireel.github.io/HGhub/
+- **一句话定位**：HGhub是一个通用的插件式视频播放器，通过JS插件聚合多来源内容，提供统一的浏览、播放与管理体验。
+- **核心功能**：
+  - 高度可扩展的插件系统：通过导入JS插件，聚合来自不同源的视频内容，并提供统一的浏览、搜索、播放界面。
+  - 沉浸式多端播放体验：桌面与移动端优化，支持手势、详情查看、多线路与清晰度灵活切换。
+  - 智能个性化片库：管理本地收藏、观看历史、续播进度，支持追更及云端列表导入。
+- **适用场景**：适用于希望将分散在不同平台的视频内容统一管理和观看的用户，也适合乐于开发插件以扩展内容来源的技术开发者。
+
+### 6. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+
+- **热度**：⭐ 16.7k（本期新增 🔺257）｜ **语言**：`TypeScript` · 🔁 连续/近期上榜
 - **标签**：`AI开发` `代理技能` `开发工具` `Google Stitch`
 - **主页**：https://stitch.withgoogle.com/docs/mcp/setup
 - **一句话定位**：这是一个Google Stitch的代理技能库，遵循开放标准，为AI编码代理提供设计、构建和实用工具能力。
@@ -80,34 +92,9 @@
   - 支持Codex、Claude Code、Cursor等主流AI编码工具的插件式安装
 - **适用场景**：适用于希望通过Google Stitch MCP服务器，为AI编码代理（如Codex、Claude Code）扩展设计、开发和实用功能能力的开发者。
 
-### 6. [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
+### 7. [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)
 
-- **热度**：⭐ 5.8k（本期新增 🔺294）｜ **语言**：`Assembly` · 🔁 连续/近期上榜
-- **标签**：`Assembly` `Machine Learning` `OS Development`
-- **一句话定位**：一个完全由纯 x86-64 汇编编写的大模型推理、训练与裸机操作系统项目，实现了零 C 语言、零标准库和零依赖。
-- **核心功能**：
-  - 完全使用 NASM 汇编实现，无 C 语言运行时及第三方依赖，体积仅几十KB
-  - 包含 Qwen3-0.6B 推理、裸机引导系统、Mini-GPT 训练器及终端盲文 TUI 界面
-  - 针对 CPU 进行了极致的 AVX2/FMA 汇编指令优化，推理性能超越部分主流 C++ 实现
-- **适用场景**：适合底层系统开发者、汇编语言爱好者以及探索 AI 模型极致极限性能的研究人员。
-
-### 7. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
-
-- **热度**：⭐ 11.6k（本期新增 🔺266）｜ **语言**：`C++` · 🔁 连续/近期上榜
-- **标签**：`远程桌面` `跨平台` `WebRTC` `CLI工具`
-- **主页**：https://www.crossdesk.cn
-- **一句话定位**：CrossDesk是一款轻量级、跨平台的远程桌面软件，支持桌面、浏览器、移动端和终端访问，并能集中管理和控制多台设备。
-- **核心功能**：
-  - 全面跨平台支持：可在Windows、macOS、Linux、iOS、Android、HarmonyOS上运行，并提供桌面、Web、移动和CLI客户端。
-  - DeskHub多设备集中管理：支持实时预览、群组控制、批量输入及文件分发，高效管理多台远程设备。
-  - 灵活连接与部署：支持局域网IP直连、P2P连接、TURN中继、SRTP加密，并可自托管部署，保障数据隐私。
-  - 高质量音视频与文件传输：提供H.264/AV1硬件编解码、远程音频、分辨率调节及双向文件/文件夹拖拽传输。
-  - 强大的终端控制器：通过CLI远程控制桌面，支持ANSI/Kitty/Sixel渲染，适用于无GUI环境或高级用户。
-- **适用场景**：适用于需要远程控制和管理多台设备的个人用户、IT管理员和技术支持人员，尤其适合远程办公、跨平台协作以及集中监控和操作多台服务器或客户端的场景。
-
-### 8. [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)
-
-- **热度**：⭐ 2.3k（本期新增 🔺263）｜ **语言**：`Go`
+- **热度**：⭐ 2.5k（本期新增 🔺247）｜ **语言**：`Go` · 🔁 连续/近期上榜
 - **标签**：`虚拟机` `GPU加速` `macOS` `Go`
 - **主页**：reims.dev
 - **一句话定位**：一款专为 Windows 平台打造的便携式 macOS 虚拟机启动器，支持通过 Vulkan 实现独显 GPU 加速。
@@ -117,9 +104,20 @@
   - 完善的 Windows 互通功能，支持剪贴板共享、拖拽传文件、文件夹共享及 VS Code 远程开发
 - **适用场景**：适合希望在 Windows PC 上进行 macOS 应用开发、跨平台测试或日常学习研究的技术人员。
 
+### 8. [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
+
+- **热度**：⭐ 6k（本期新增 🔺235）｜ **语言**：`Assembly` · 🔁 连续/近期上榜
+- **标签**：`Assembly` `Machine Learning` `OS Development`
+- **一句话定位**：一个完全由纯 x86-64 汇编编写的大模型推理、训练与裸机操作系统项目，实现了零 C 语言、零标准库和零依赖。
+- **核心功能**：
+  - 完全使用 NASM 汇编实现，无 C 语言运行时及第三方依赖，体积仅几十KB
+  - 包含 Qwen3-0.6B 推理、裸机引导系统、Mini-GPT 训练器及终端盲文 TUI 界面
+  - 针对 CPU 进行了极致的 AVX2/FMA 汇编指令优化，推理性能超越部分主流 C++ 实现
+- **适用场景**：适合底层系统开发者、汇编语言爱好者以及探索 AI 模型极致极限性能的研究人员。
+
 ### 9. [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)
 
-- **热度**：⭐ 11.1k（本期新增 🔺251）｜ **语言**：`JavaScript` · 🔁 连续/近期上榜
+- **热度**：⭐ 11.3k（本期新增 🔺200）｜ **语言**：`JavaScript` · 🔁 连续/近期上榜
 - **标签**：`像素艺术` `游戏开发` `视觉特效` `AI工具`
 - **主页**：https://patch-gg.github.io/pixelfx/
 - **一句话定位**：提供244种像素艺术特效代码库，涵盖多种游戏元素，并支持导出为精灵图或用于浏览器游戏，还附带AI生成工具。
@@ -132,7 +130,7 @@
 
 ### 10. [nexu-io/opengame](https://github.com/nexu-io/opengame)
 
-- **热度**：⭐ 5.4k（本期新增 🔺242）｜ **语言**：`TypeScript` · 🔁 连续/近期上榜
+- **热度**：⭐ 5.6k（本期新增 🔺190）｜ **语言**：`TypeScript` · 🔁 连续/近期上榜
 - **标签**：`AI 游戏生成器` `AI 智能体` `游戏开发` `TypeScript`
 - **一句话定位**：开源的超级游戏智能体，赋能 Claude Code、DeepSeek 等 AI 智能体一键开发、测试并发布 3D 与小游戏。
 - **核心功能**：
