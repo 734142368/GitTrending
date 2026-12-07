@@ -1515,5 +1515,65 @@
       ]
     },
     "updated_at": "2026-12-05"
+  },
+  "CloakHQ/CloakBrowser": {
+    "language": "Python",
+    "license": "MIT",
+    "homepage": "https://cloakbrowser.dev/",
+    "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+    "summary": {
+      "one_liner": "一个从 C++ 源码级修改指纹的隐匿版 Chromium 浏览器，作为 Playwright 的无缝替代方案，轻松绕过各种严格的机器人检测。",
+      "features": [
+        "108个源码级 C++ 指纹补丁，完美伪装 canvas、WebGL、音频、字体及硬件等特征",
+        "作为 Playwright 和 Puppeteer 的无缝替换组件，仅需修改导入即可直接使用",
+        "内置 humanize 标志，支持生成拟真的鼠标轨迹、键盘输入时序与滚动行为"
+      ],
+      "use_cases": "适用于需要进行大规模 Web 爬虫、自动化测试以及需要稳定绕过 Cloudflare、reCAPTCHA 等反爬系统的开发者。",
+      "tags": [
+        "网络爬虫",
+        "浏览器自动化"
+      ]
+    },
+    "updated_at": "2026-12-07"
+  },
+  "ahujasid/mcp-for-blender": {
+    "language": "Python",
+    "license": "GPL-3.0",
+    "homepage": "https://www.mcp-for-blender.com/",
+    "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+    "summary": {
+      "one_liner": "一个通过大语言模型（LLM）控制 Blender 3D 的开源社区插件，支持用自然语言进行提示词辅助的 3D 建模与场景创作。",
+      "features": [
+        "支持通过任意主流 LLM（如 Claude、Cursor 等）直接控制 Blender",
+        "提供一键安装脚本，自动配置主流 AI 客户端与 Blender 插件",
+        "实现 Prompt 提示词辅助的 3D 建模、场景创建与元素操控"
+      ],
+      "use_cases": "适合 3D 艺术家、开发者以及对生成式 AI 感兴趣的创作者，用于实现自然语言驱动的自动化 3D 建模与场景设计。",
+      "tags": [
+        "3D建模",
+        "人工智能"
+      ]
+    },
+    "updated_at": "2026-12-07"
+  },
+  "citrolabs/ego-lite": {
+    "language": "JavaScript",
+    "license": "MIT",
+    "homepage": "https://lite.ego.app",
+    "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+    "summary": {
+      "one_liner": "专为 AI 代理设计的极速浏览器，支持在独立隔离空间中运行浏览器自动化任务，让你与 AI 同时操作互不干扰。",
+      "features": [
+        "多任务隔离空间：为每个 AI 代理提供独立的后台 Space，互不抢占浏览器窗口与鼠标",
+        "代码直接调用：通过 JavaScript 函数暴露能力，减少 Token 消耗并大幅提升复杂任务执行速度",
+        "无缝继承登录状态：支持一键迁移 Chrome 浏览数据，让 AI 立即拥有你的真实登录状态与 Cookie"
+      ],
+      "use_cases": "适合需要频繁使用 AI 代理（如 Claude Code、Codex）进行网页自动化、数据抓取和多任务并行处理的开发者。",
+      "tags": [
+        "AI Agent",
+        "浏览器自动化"
+      ]
+    },
+    "updated_at": "2026-12-07"
   }
 }
