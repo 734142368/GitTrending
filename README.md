@@ -6,7 +6,7 @@
 
 <!-- DIGEST_LINKS_START -->
 
-- 📅 **日榜**：[📅 OpenGithubs 日榜中文深度汇总（2026-12-07）](reports/daily/LATEST.md)
+- 📅 **日榜**：[📅 OpenGithubs 日榜中文深度汇总（2026-12-08）](reports/daily/LATEST.md)
 - 📊 **周榜**：[📊 OpenGithubs 周榜中文深度汇总（2026-12-06）](reports/weekly/LATEST.md)
 - 🏆 **月榜**：[🏆 OpenGithubs 月榜中文深度汇总（2026-11-30）](reports/monthly/LATEST.md)
 

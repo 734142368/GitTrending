@@ -1595,5 +1595,49 @@
       ]
     },
     "updated_at": "2026-12-08"
+  },
+  "HKUDS/Game-Anything": {
+    "language": "JavaScript",
+    "license": "MIT",
+    "homepage": "https://agx.cool",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "summary": {
+      "one_liner": "一个基于 AI 的 Agent 原生游戏化学习平台，可将你想要学习的任何知识转化为沉浸式交互游戏。",
+      "features": [
+        "AI 驱动的游戏自动生成，告别枯燥的被动问答",
+        "将复杂概念（如算法、乐理、法律）融入游戏规则中",
+        "支持即时反馈与多策略重玩，在实践中掌握知识"
+      ],
+      "use_cases": "适合学生、教育工作者以及对游戏化学习感兴趣的技术人员，用于寓教于乐地探索跨学科知识。",
+      "tags": [
+        "AI Agent",
+        "教育科技",
+        "游戏生成",
+        "大语言模型"
+      ]
+    },
+    "updated_at": "2026-12-09"
+  },
+  "openai/mcpfs": {
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "homepage": "",
+    "description": "MCP Filesystem Tools",
+    "summary": {
+      "one_liner": "将一个或多个 MCP 服务器暴露为只读文件系统，允许用户通过标准 Unix 工具直接查看资源、技能并运行工具。",
+      "features": [
+        "支持通过 Linux FUSE 在本地挂载 MCP 服务器，或通过 vhost-user virtio-fs 服务于虚拟机",
+        "能够使用普通的 Unix 命令读取资源文件、查看工具手册并执行带参数的工具脚本",
+        "支持单服务器或多服务器聚合挂载，自动处理重名冲突并提供统一的目录命名空间"
+      ],
+      "use_cases": "适合开发者在 Linux 环境下，通过熟悉的文件系统和命令行操作来调试、测试和交互 MCP 服务器。",
+      "tags": [
+        "Rust",
+        "MCP",
+        "FUSE",
+        "Filesystem"
+      ]
+    },
+    "updated_at": "2026-12-09"
   }
 }
