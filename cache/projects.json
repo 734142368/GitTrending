@@ -1639,5 +1639,42 @@
       ]
     },
     "updated_at": "2026-12-09"
+  },
+  "xiaoyang111222/cn-math-taxonomy": {
+    "language": "Python",
+    "license": "NOASSERTION",
+    "homepage": "https://math.pansgo.com/",
+    "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
+    "summary": {
+      "one_liner": "一个覆盖中小学11门学科的开源知识图谱与题库数据集，严格对齐国家课程标准与主流教材，支持自适应前置诊断。",
+      "features": [
+        "包含11个学科的4,300+知识点、7,000+先修关系及17,000+道配套题库",
+        "严格对齐中国国家课程标准与人教版、统编版等主流教材版本映射",
+        "提供开箱即用的JSON格式数据与Python加载示例，支持自适应前置知识诊断"
+      ],
+      "use_cases": "适用于教育科技开发者、在线教育机构及研究人员构建个性化学习路径、智能题库或自适应诊断系统。",
+      "tags": [
+        "教育科技",
+        "知识图谱"
+      ]
+    },
+    "updated_at": "2026-12-10"
+  },
+  "MiniMax-AI/MFlashKV": {
+    "language": "C++",
+    "license": "MIT",
+    "homepage": "",
+    "description": "",
+    "summary": {
+      "one_liner": "（AI 总结失败，原文：暂无）",
+      "features": [
+        "错误信息: HTTP Error 503: Service Unavailable"
+      ],
+      "use_cases": "待重试",
+      "tags": [
+        "C++"
+      ]
+    },
+    "updated_at": "2026-12-10"
   }
 }
